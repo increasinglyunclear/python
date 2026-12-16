@@ -6,7 +6,10 @@ Natural systems already compute, measurably, and we can read and use that comput
 
 This repository is a first prototype (v1, December 2026), built from one minute of video of a tree canopy moving in the wind.
 
-▶ **Demo video:** [leaves-field-computing-demo.mp4](https://kdrive.infomaniak.com/app/share/1698183/48c2ffaf-9c94-4b6e-b444-d541f7603fd0)
+[![Still from the demo video: a tree canopy with tracked points, measurements, and a passage written by the tree](images/demo.jpg)](https://kdrive.infomaniak.com/app/share/1698183/48c2ffaf-9c94-4b6e-b444-d541f7603fd0)
+
+▶ **Demo video:** [leaves-field-computing-demo.mp4](https://kdrive.infomaniak.com/app/share/1698183/48c2ffaf-9c94-4b6e-b444-d541f7603fd0) (click the image to play)
+
 
 ## About the prototype
 
