@@ -1,0 +1,11 @@
+{
+ "seconds": 59.7,
+ "raw_samples": 386436,
+ "distinct_values": 95,
+ "min_entropy_bits_per_sample": 2.18,
+ "credited_bits_per_second": 7063,
+ "output_bytes_per_half": 26351,
+ "motion_stamp_A": "df31aabe512dc2e17bfda72c985f0726",
+ "motion_stamp_B": "3feba04edc0c55f32bd2f00997fa8034",
+ "sway_spectrum_correlation_between_halves": 0.88
+}
