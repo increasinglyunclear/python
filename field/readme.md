@@ -2,7 +2,7 @@
 
 **Offline machine learning with natural processes in the physical world.**
 
-Natural systems already compute, measurably, and we can read and use that computation. This is not AI *about* physics ("physical AI") but physics as *part of* the AI: a tree, water or the ground does part of the work, and an everyday device reads it out, offline.
+Natural systems already compute, measurably, and we can read and use that computation. This is not AI *about* physics ("physical AI") but physics as *part of* the AI: a tree, water or the ground does part of the work, and an everyday device reads it out, offline. "Field" here has a dual meaning: "in the field" and physical fields, such as the motion of trees, water, or the ground. This extends MacLennan's (1999) "field computation", a narrower mathematical model that processes information as spatially continuous arrangements of continuous data.
 
 This repository is a first prototype (v1, December 2026), built from one minute of video of a tree canopy moving in the wind.
 
@@ -10,6 +10,9 @@ This repository is a first prototype (v1, December 2026), built from one minute 
 
 ▶ **Demo video:** [leaves-field-computing-demo.mp4](https://kdrive.infomaniak.com/app/share/1698183/48c2ffaf-9c94-4b6e-b444-d541f7603fd0) (click the image to play)
 
+## About the project
+
+There is widespread anxiety about cyberattacks and infrastructure going dark. AI's dependence on data centres, the grid and the network concentrate power and creates fragility. I am creating a system that runs locally and offline, on a smartphone or other small, portable device, which senses a physical phenomenon (e.g. wind, water, movement - many other natural processes) and uses such physical processes for computation, feeding a small, local AI model. In "physical reservoir computing" a physical system performs the heavy, nonlinear part of the computation; only a tiny linear readout is trained and runs on the device. So I am offloading much of the computation onto real-world physics, which cuts energy and removes cloud dependence. The natural motion also supplies randomness to generative models. Previous work (Aita 2023) demonstrates the principle, and related work is in "thermodynamic computing" and harnessing the noise inside silicon. I instead harness the noise and dynamics of the world outside it, for free.
 
 ## About the prototype
 
@@ -84,6 +87,6 @@ Any video of moving vegetation works in place of `leaves.mp4`; a tripod helps. T
 
 ## Credits
 
-Kevin Walker ([Philosophy Machines](https://philosophymachines.com)
+Kevin Walker ([Philosophy Machines](https://philosophymachines.com))
 
 Code: MIT licence (see `LICENSE`). *Leaves of Grass*: public domain.
