@@ -16,9 +16,9 @@ There is widespread anxiety about cyberattacks and infrastructure going dark. AI
 
 ## About the prototype
 
-1. **The canopy as a computing reservoir.** About 120 points on leaves and twigs are tracked frame by frame. In *physical reservoir computing* a physical system performs the heavy, nonlinear part of a computation and only a small linear readout is trained. Each tracked point is one unit of that reservoir; its motion (camera shake removed) is the unit's state.
-2. **The canopy as a source of randomness.** The motion is turned into usable random numbers: about **7,000 bits per second** on a conservative estimate.
-3. **The tree chooses words.** Every half-second, a hash of the leaf motion just seen picks the next word of a small language model trained on Walt Whitman's *Leaves of Grass* (1855). The same works with a real local language model (tested with Qwen 2.5 3B, offline on a laptop).
+1. **The forest as a computing reservoir.** About 120 points on leaves and twigs are tracked frame by frame. In *physical reservoir computing* a physical system performs the heavy, nonlinear part of a computation and only a small linear readout is trained. Each tracked point is one unit of that reservoir; its motion (camera shake removed) is the unit's state.
+2. **The forest as a source of randomness.** The motion is turned into usable random numbers: about **7,000 bits per second** on a conservative estimate.
+3. **The forest chooses words.** Every half-second, a hash of the leaf motion just seen picks the next word of a small language model trained on Walt Whitman's *Leaves of Grass* (1855). The same works with a real local language model (tested with Qwen 2.5 3B, offline on a laptop).
 
 Others are building chips that harness the noise *inside* silicon for AI ("thermodynamic computing", e.g. Melanson et al. 2025). Field Computing instead harnesses the noise and dynamics of the world *outside* it.
 
@@ -67,9 +67,9 @@ Any video of moving vegetation works in place of `leaves.mp4`; a tripod helps. T
 
 ## Limitations
 
-- **No trained readout yet.** There was no wind measurement alongside the footage, so nothing to train the reservoir's readout against. Training and testing it (including an ablation test: does the readout do better on the tree's motion than on the raw input?) is the next milestone.
+- **No trained readout yet.** There was no wind measurement alongside the footage, so nothing to train the reservoir's readout against. Training and testing it (including an ablation test: does the readout do better on tree motion than on the raw input?) is the next milestone.
 - **The randomness estimate is optimistic.** The estimator assumes independent samples; neighbouring points and frames are correlated. Full NIST SP 800-90B testing is to come.
-- **Not all of it is the tree.** Some randomness comes from the camera's own sensor noise; separating the two needs a comparison with a still scene.
+- **Not all of it is the forest.** Some randomness comes from the camera's own sensor noise; separating the two needs a comparison with a still scene.
 - **Place signatures are a hypothesis.** The sway spectrum is similar in both halves of the clip, but whether it can tell trees apart, or be forged, needs footage of many trees.
 - **Local LLM mode.** oMLX does not support continuing a partial reply, so there the canopy seeds each *line*, not each word. The Whitman model shows the word-by-word version.
 
